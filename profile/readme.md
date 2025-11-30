@@ -4,6 +4,6 @@
 
 **Hello there!**
 
-This is **BookHeaven**, the perfect companion for your Android e-reader.
+This is **BookHeaven**, the perfect fit for your Android e-reader.
 
-Check out [the website](https://bookheaven.ggarrido.dev) if you want to know more :)
+Check out [the website](https://bookheaven.ggarrido.dev) and the repositories below if you want to know more 😉
